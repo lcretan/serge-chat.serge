@@ -35,13 +35,13 @@ requests = "^2.32.3"
 langchain = "^0.0.180"
 loguru = "^0.7.3"
 redis = {extras = ["hiredis"], version = "^5.2.1"}
-pytest = "^8.3.5"
+pytest = ">=8.3.5,<10.0.0"
 hypercorn = {extras = ["trio"], version = "^0.17.3"}
 
 pyjwt = "^2.10.1"
 python-jose = {extras = ["cryptography"], version = "^3.4.0"}
 aiofiles = "^24.1.0"
-python-multipart = "^0.0.20"
+python-multipart = ">=0.0.20,<0.0.32"
 debugpy = "^1.8.13"
 sqlalchemy = "^2.0.36"
 [tool.ruff]
